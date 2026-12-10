@@ -10,23 +10,23 @@ Try to associate the animation entries in [Bangumi 番组计划](https://bgm.tv/
 
 ## Update Status
 
-- Last update at: `2026-12-03 05:18:41` (CET, UTC+01:00)
+- Last update at: `2026-12-10 05:50:56` (CET, UTC+01:00)
 - Last data summary:
 
 | Info Site | Count | Link Format |
 |:----:|----:|:----|
-| Bangumi | 29464 | `https://bgm.tv/subject/{bgm_id:\d+}` |
-| Douban | 20134 | `https://movie.douban.com/subject/{douban_id:\d+}/` |
+| Bangumi | 29590 | `https://bgm.tv/subject/{bgm_id:\d+}` |
+| Douban | 20340 | `https://movie.douban.com/subject/{douban_id:\d+}/` |
 | Bilibili | 3435 | `https://www.bilibili.com/bangumi/media/{bili_id:md\d+}/` |
-| AniDB | 12856 | `https://anidb.net/anime/{anidb_id:\d+}` |
-| MyAnimeList | 15717 | `https://myanimelist.net/anime/{mal_id:\d+}` |
-| TMDB | 19270 | `https://www.themoviedb.org/{tmdb_id:tv/\d+(/season/\d+(/episode/\d+)?)?\|movie/\d+}` |
-| IMDb | 10645 | `https://www.imdb.com/title/{imdb_id:tt\d+}/` |
-| TheTVDB | 7743 | `https://thetvdb.com/dereferrer/series/{tvdb_id:\d+}` |
-| Wikidata | 3632 | `https://www.wikidata.org/wiki/{wikidata_id:Q\d+}` |
-| AniList | 13683 | `https://anilist.co/anime/{anilist_id:\d+}` |
-| AniSearch | 13486 | `https://www.anisearch.com/anime/{anisearch_id:\d+}` |
-| Anime-Planet | 14873 | `https://anime-planet.com/anime/{anime_planet_id:[\w\-]+}` |
+| AniDB | 12859 | `https://anidb.net/anime/{anidb_id:\d+}` |
+| MyAnimeList | 15765 | `https://myanimelist.net/anime/{mal_id:\d+}` |
+| TMDB | 19318 | `https://www.themoviedb.org/{tmdb_id:tv/\d+(/season/\d+(/episode/\d+)?)?\|movie/\d+}` |
+| IMDb | 10705 | `https://www.imdb.com/title/{imdb_id:tt\d+}/` |
+| TheTVDB | 7751 | `https://thetvdb.com/dereferrer/series/{tvdb_id:\d+}` |
+| Wikidata | 3651 | `https://www.wikidata.org/wiki/{wikidata_id:Q\d+}` |
+| AniList | 13711 | `https://anilist.co/anime/{anilist_id:\d+}` |
+| AniSearch | 13496 | `https://www.anisearch.com/anime/{anisearch_id:\d+}` |
+| Anime-Planet | 14907 | `https://anime-planet.com/anime/{anime_planet_id:[\w\-]+}` |
 
 ## Data Schema
 
