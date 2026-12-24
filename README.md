@@ -10,23 +10,23 @@ Try to associate the animation entries in [Bangumi 番组计划](https://bgm.tv/
 
 ## Update Status
 
-- Last update at: `2026-12-17 06:08:00` (CET, UTC+01:00)
+- Last update at: `2026-12-24 07:46:06` (CET, UTC+01:00)
 - Last data summary:
 
 | Info Site | Count | Link Format |
 |:----:|----:|:----|
-| Bangumi | 29638 | `https://bgm.tv/subject/{bgm_id:\d+}` |
-| Douban | 20525 | `https://movie.douban.com/subject/{douban_id:\d+}/` |
-| Bilibili | 3435 | `https://www.bilibili.com/bangumi/media/{bili_id:md\d+}/` |
-| AniDB | 12862 | `https://anidb.net/anime/{anidb_id:\d+}` |
-| MyAnimeList | 15785 | `https://myanimelist.net/anime/{mal_id:\d+}` |
-| TMDB | 19358 | `https://www.themoviedb.org/{tmdb_id:tv/\d+(/season/\d+(/episode/\d+)?)?\|movie/\d+}` |
-| IMDb | 10771 | `https://www.imdb.com/title/{imdb_id:tt\d+}/` |
-| TheTVDB | 7754 | `https://thetvdb.com/dereferrer/series/{tvdb_id:\d+}` |
-| Wikidata | 3675 | `https://www.wikidata.org/wiki/{wikidata_id:Q\d+}` |
-| AniList | 13725 | `https://anilist.co/anime/{anilist_id:\d+}` |
-| AniSearch | 13504 | `https://www.anisearch.com/anime/{anisearch_id:\d+}` |
-| Anime-Planet | 14919 | `https://anime-planet.com/anime/{anime_planet_id:[\w\-]+}` |
+| Bangumi | 29683 | `https://bgm.tv/subject/{bgm_id:\d+}` |
+| Douban | 20719 | `https://movie.douban.com/subject/{douban_id:\d+}/` |
+| Bilibili | 3436 | `https://www.bilibili.com/bangumi/media/{bili_id:md\d+}/` |
+| AniDB | 12868 | `https://anidb.net/anime/{anidb_id:\d+}` |
+| MyAnimeList | 15795 | `https://myanimelist.net/anime/{mal_id:\d+}` |
+| TMDB | 19393 | `https://www.themoviedb.org/{tmdb_id:tv/\d+(/season/\d+(/episode/\d+)?)?\|movie/\d+}` |
+| IMDb | 10845 | `https://www.imdb.com/title/{imdb_id:tt\d+}/` |
+| TheTVDB | 7763 | `https://thetvdb.com/dereferrer/series/{tvdb_id:\d+}` |
+| Wikidata | 3693 | `https://www.wikidata.org/wiki/{wikidata_id:Q\d+}` |
+| AniList | 13731 | `https://anilist.co/anime/{anilist_id:\d+}` |
+| AniSearch | 13512 | `https://www.anisearch.com/anime/{anisearch_id:\d+}` |
+| Anime-Planet | 14926 | `https://anime-planet.com/anime/{anime_planet_id:[\w\-]+}` |
 
 ## Data Schema
 
